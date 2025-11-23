@@ -1,0 +1,7 @@
+flask
+flask-cors
+gunicorn
+tensorflow==2.18.0
+tensorflow-text==2.18.0
+numpy
+scikit-learn
